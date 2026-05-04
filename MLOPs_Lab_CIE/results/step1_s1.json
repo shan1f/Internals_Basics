@@ -1,0 +1,22 @@
+{
+    "experiment_name": "testforge-defect-count",
+    "models": [
+        {
+            "name": "LinearRegression",
+            "mae": 3.0820368439978143,
+            "rmse": 3.6661085279251275,
+            "r2": 0.9394142096171775,
+            "mape": 0.13104345001668866
+        },
+        {
+            "name": "GradientBoosting",
+            "mae": 8.062043214309792,
+            "rmse": 9.975459288008938,
+            "r2": 0.5514344211741625,
+            "mape": 0.2536823287261695
+        }
+    ],
+    "best_model": "LinearRegression",
+    "best_metric_name": "rmse",
+    "best_metric_value": 3.6661085279251275
+}

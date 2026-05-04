@@ -1,0 +1,12 @@
+{
+    "image_name": "testforge-predictor",
+    "image_tag": "v1",
+    "base_image": "python:3.10-slim",
+    "test_input": {
+        "test_cases": 274.0,
+        "code_churn_lines": 2701.0,
+        "sprint_velocity": 32.0,
+        "is_regression_suite": 0.0
+    },
+    "prediction": 33.9958897052563
+}
